@@ -1,4 +1,4 @@
-# পাঁচটি ডেমো ডোমেনের cPanel সেটআপ
+# গাড়ি কেনার সাইটগুলোর cPanel সেটআপ
 
 প্রতিটি ZIP-এর ফাইল সম্পূর্ণভাবে সংশ্লিষ্ট ডোমেনের Document Root-এ এক্সট্র্যাক্ট করুন। index.php এবং .htaccess যেন সেই ফোল্ডারের সরাসরি ভেতরে থাকে।
 
@@ -9,11 +9,12 @@
 | dubaitest3.farhadcomputer.xyz | Midnight violet |
 | dubaitest4.farhadcomputer.xyz | Cobalt daylight |
 | dubaitest5.farhadcomputer.xyz | Terracotta dusk |
+| damagedcaruae.com | Teal showroom |
 
 ## একই ডাটাবেস
 
 1. একটি যৌথ MySQL বা MariaDB ডেমো ডাটাবেসে মূল main ব্রাঞ্চের [farhadco_uae.sql](https://github.com/ftefarhadtelecom-hue/dubai-web/blob/main/farhadco_uae.sql) একবার ইমপোর্ট করুন। একই স্কিমা আগে থেকেই থাকলে আবার ইমপোর্ট করবেন না।
-2. পাঁচটি Document Root যদি একই parent ফোল্ডারে থাকে, সেই parent-এর মধ্যে dubai-designs-private/demo-db.php তৈরি করুন। যেমন Document Root /home/account/dubaitest1.farhadcomputer.xyz হলে private ফাইলটির ঠিকানা /home/account/dubai-designs-private/demo-db.php। Document Root আলাদা parent-এ থাকলে প্রতিটি parent-এ একই ডাটাবেসের তথ্য দিয়ে private ফাইলটি রাখুন।
+2. ডোমেনগুলোর Document Root যদি একই parent ফোল্ডারে থাকে, সেই parent-এর মধ্যে dubai-designs-private/demo-db.php তৈরি করুন। যেমন Document Root /home/account/dubaitest1.farhadcomputer.xyz হলে private ফাইলটির ঠিকানা /home/account/dubai-designs-private/demo-db.php। Document Root আলাদা parent-এ থাকলে প্রতিটি parent-এ একই ডাটাবেসের তথ্য দিয়ে private ফাইলটি রাখুন।
 3. নিচের নমুনায় হোস্টিংয়ের ডাটাবেসের তথ্য বসান। সব ডোমেনে একই db_name, ব্যবহারকারী, পাসওয়ার্ড ও link_secret দিন।
 
 ~~~php
