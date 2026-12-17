@@ -1,8 +1,22 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /admin/*?lang=
+Disallow: /cgi-bin/
+Disallow: /cgi-bin/*?lang=
+Disallow: /tmp/
+Disallow: /tmp/*?lang=
+Disallow: /*?*
+Allow: /*?lang=en$
+Allow: /*?lang=ar$
+Allow: /*?lang=bn$
 Disallow: /api/
+Disallow: /api/*?lang=
 Disallow: /includes/
+Disallow: /includes/*?lang=
 Disallow: /_dcc/
+Disallow: /_dcc/*?lang=
 Disallow: /private/
+Disallow: /private/*?lang=
 
 Sitemap: https://damagedcaruae.com/sitemap.xml
