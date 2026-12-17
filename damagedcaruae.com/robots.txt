@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /includes/
+Disallow: /_dcc/
+Disallow: /private/
+
+Sitemap: https://damagedcaruae.com/sitemap.xml
