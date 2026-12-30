@@ -17,7 +17,7 @@
 </div>
 <div class="footer-bottom">
   <span>© <?= gmdate("Y") ?> <bdi lang="en">Damaged Car Uae</bdi></span>
-  <a class="footer-credit" href="https://studio.farhadcomputer.xyz/" lang="en" dir="ltr">Farhad Computer AI Studio</a>
+  <a class="footer-credit" href="https://studio.farhadcomputer.xyz/" lang="en" dir="ltr">Design and Development by <strong>Farhad Computer AI Studio</strong></a>
   <span><?= tr('Dubai, United Arab Emirates') ?></span>
 </div></div></footer>
 <div class="floating-contact">
